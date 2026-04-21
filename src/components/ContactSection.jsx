@@ -2,6 +2,8 @@ import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useInView, useScroll, useSpring, useTransform } from 'framer-motion';
 
+import contactBg from '../images/img6.webp';
+
 export default function ContactSection() {
   const sectionRef = useRef(null);
   const { scrollYProgress } = useScroll({
@@ -21,7 +23,7 @@ export default function ContactSection() {
           y,
           height: '120%',
           top: '-10%',
-          backgroundImage: 'url(/images/img6.webp)',
+          backgroundImage: `url(${contactBg})`,
           backgroundSize: 'cover',
           backgroundRepeat: 'no-repeat',
           backgroundPosition: 'center 75%',

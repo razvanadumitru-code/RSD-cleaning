@@ -1,6 +1,9 @@
 import React from 'react';
+import bubblesIcon from '../assets/icons/bubbles.svg';
+import clockCheckIcon from '../assets/icons/clock-check.svg';
+import usersThreeIcon from '../assets/icons/users-three.svg';
 
-const icons = ['/icons/bubbles.svg', '/icons/clock-check.svg', '/icons/users-three.svg'];
+const icons = [bubblesIcon, clockCheckIcon, usersThreeIcon];
 
 export default function ServiceBox({ title, description, index = 0 }) {
   return (

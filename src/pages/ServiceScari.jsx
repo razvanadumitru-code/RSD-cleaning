@@ -5,6 +5,8 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import ContactSection from '../components/ContactSection';
 
+import serviceImage from '../images/srv5.webp';
+
 const ACCENT_PURPLE = '#7C3AED';
 
 export default function ServiceScari() {
@@ -49,7 +51,7 @@ export default function ServiceScari() {
                 transition={{ duration: 1, ease: 'easeOut', delay: 0.6 }}
               >
                 <div className="aspect-[4/3] w-full bg-gradient-to-br from-purple-100 to-purple-200 rounded-2xl flex items-center justify-center">
-                  <img src="/images/srv5.webp" alt="Curățenie scări de bloc" className="w-full h-full object-cover rounded-2xl" />
+                  <img src={serviceImage} alt="Curățenie scări de bloc" className="w-full h-full object-cover rounded-2xl" />
                 </div>
               </motion.div>
               

@@ -1,6 +1,7 @@
 import React, { useMemo, useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, animate, useMotionValue } from 'framer-motion';
+import planImage from '../images/price.webp';
 
 export default function PricingPlanner({
   accentColor = '#7C3AED',
@@ -261,7 +262,7 @@ export default function PricingPlanner({
                   <div
                     className="absolute inset-0 opacity-90"
                     style={{
-                      backgroundImage: `url(/images/price.webp)`,
+                      backgroundImage: `url(${planImage})`,
                       backgroundSize: 'cover',
                       backgroundPosition: 'top',
                       backgroundRepeat: 'no-repeat',

@@ -3,6 +3,8 @@ import { motion } from 'framer-motion';
 import { Check } from 'lucide-react';
 import StatsBar from './StatsBar';
 
+import tripleImage from '../images/img2.webp';
+
 export default function TripleSection() {
   const viewport = { once: true, amount: 0.3 };
 
@@ -70,7 +72,7 @@ export default function TripleSection() {
             {/* Left part - Image */}
             <div className="flex-1 w-full">
               <motion.img
-                src="/images/img2.webp"
+                src={tripleImage}
                 alt="Cleaning services"
                 className="w-full max-w-[400px] md:max-w-[500px] lg:max-w-[550px] h-auto aspect-square object-cover rounded-lg mx-auto md:mx-0"
                 initial={{ opacity: 0, x: -50 }}

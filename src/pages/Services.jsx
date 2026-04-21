@@ -6,6 +6,16 @@ import ContactSection from '../components/ContactSection';
 import ServiceGrid from '../components/ServiceGrid';
 import ReviewsGrid from '../components/ReviewsGrid';
 
+import srv1 from '../images/srv1.webp';
+import srv2 from '../images/srv2.webp';
+import srv3 from '../images/srv3.webp';
+import srv4 from '../images/srv4.webp';
+import srv5 from '../images/srv5.webp';
+import srv6 from '../images/srv6.webp';
+import reviewImg3 from '../images/img3.webp';
+import reviewImg4 from '../images/img4.webp';
+import reviewImg5 from '../images/img5.webp';
+
 const ACCENT_PURPLE = '#7C3AED';
 
 export default function Services() {
@@ -30,37 +40,37 @@ export default function Services() {
     {
       title: 'Curățenie generală',
       description: 'Întreținere completă pentru locuințe și spații comerciale, cu atenție la fiecare detaliu.',
-      imageUrl: '/images/srv1.webp',
+      imageUrl: srv1,
       link: '/services/curatenie-generala',
     },
     {
       title: 'Curățenie după renovare',
       description: 'Îndepărtăm praful fin, urmele de materiale și redăm spațiului un aspect impecabil.',
-      imageUrl: '/images/srv2.webp',
+      imageUrl: srv2,
       link: '/services/dupa-renovare',
     },
     {
       title: 'Curățenie birouri',
       description: 'Un mediu de lucru curat, ordonat și igienizat, adaptat programului companiei tale.',
-      imageUrl: '/images/srv3.webp',
+      imageUrl: srv3,
       link: '/services/birouri',
     },
     {
       title: 'Curățenie canapele & textile',
       description: 'Curățare în profunzime pentru tapițerie, saltele și textile, cu soluții blânde și eficiente.',
-      imageUrl: '/images/srv4.webp',
+      imageUrl: srv4,
       link: '/services/textile',
     },
     {
       title: 'Curățenie scări de bloc',
       description: 'Întreținere periodică pentru spații comune, cu standarde constante și rezultate vizibile.',
-      imageUrl: '/images/srv5.webp',
+      imageUrl: srv5,
       link: '/services/scari',
     },
     {
       title: 'Igienizare & dezinfectare',
       description: 'Proceduri sigure de igienizare pentru un plus de protecție, cu accent pe zonele intens folosite.',
-      imageUrl: '/images/srv6.webp',
+      imageUrl: srv6,
       link: '/services/igienizare',
     },
   ];
@@ -69,7 +79,7 @@ export default function Services() {
     {
       name: 'Andreea Popescu',
       role: 'Homeowner',
-      image: '/images/img3.webp',
+      image: reviewImg3,
       reviewText: 'Serviciu impecabil, atenție la detalii și comunicare foarte bună. Casa a arătat excelent după intervenție.',
       rating: 5.0,
       platformLogo: 'google',
@@ -77,7 +87,7 @@ export default function Services() {
     {
       name: 'Mihai Ionescu',
       role: 'Office Manager',
-      image: '/images/img4.webp',
+      image: reviewImg4,
       reviewText: 'Echipă punctuală și profesionistă. Biroul a fost curățat rapid, dar cu rezultate vizibile imediat.',
       rating: 5.0,
       platformLogo: 'google',
@@ -85,7 +95,7 @@ export default function Services() {
     {
       name: 'Elena Dumitrescu',
       role: 'Property Manager',
-      image: '/images/img5.webp',
+      image: reviewImg5,
       reviewText: 'Am apreciat produsele folosite și modul de lucru. Totul a fost curat, fără mirosuri puternice, foarte plăcut.',
       rating: 5.0,
       platformLogo: 'google',

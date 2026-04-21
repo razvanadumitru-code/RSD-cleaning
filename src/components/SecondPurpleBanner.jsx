@@ -2,20 +2,24 @@ import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useInView } from 'framer-motion';
 
+import bannerImg3 from '../images/img3.webp';
+import bannerImg4 from '../images/img4.webp';
+import bannerImg5 from '../images/img5.webp';
+
 export default function SecondPurpleBanner() {
   const services = [
     {
-      image: '/images/img3.webp',
+      image: bannerImg3,
       title: 'Curățenie generală',
       description: 'Reîmprospătează-ți spațiul cu serviciul nostru de curățenie la domiciliu.'
     },
     {
-      image: '/images/img4.webp',
+      image: bannerImg4,
       title: 'Curățenie Birouri',
       description: 'Respiră mai curat cu serviciul nostru de îndepărtare a prafului.'
     },
     {
-      image: '/images/img5.webp',
+      image: bannerImg5,
       title: 'Igienizare',
       description: 'Protejează-ți spațiul cu serviciul nostru de dezinfecție.'
     }

@@ -2,6 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
+import heroImage from '../images/img1.webp';
+
 export default function Hero() {
   return (
     <section className="w-full bg-white box-border overflow-x-hidden">
@@ -49,12 +51,14 @@ export default function Hero() {
           {/* Right content */}
           <div className="flex-1 w-full flex justify-center md:justify-end items-center">
             <motion.img
-              src="/images/img1.webp"
+              src={heroImage}
               alt="Cleaning services"
+              width={450}
+              height={450}
               className="w-full max-w-[300px] md:max-w-[400px] lg:max-w-[450px] h-auto aspect-square object-cover rounded-lg"
               initial={{ opacity: 0, x: 50 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 1, ease: 'easeOut', delay: 0.7 }}
+              transition={{ duration: 1, ease: 'easeOut', delay: 0.2 }}
             />
           </div>
         </div>
