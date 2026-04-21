@@ -41,7 +41,7 @@ import ContactSection from '../components/ContactSection';
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 1, ease: 'easeOut', delay: 0.3 }}
             >
-              <img src="/src/images/abt1.webp" alt="abt1" className="w-full h-full object-cover rounded-2xl" />
+              <img src="/images/abt1.webp" alt="abt1" className="w-full h-full object-cover rounded-2xl" />
             </motion.div>
             <motion.div 
               className="aspect-[16/9] w-full max-w-[700px] mx-auto bg-gradient-to-br from-purple-100 to-purple-200 rounded-2xl flex items-center justify-center"
@@ -49,7 +49,7 @@ import ContactSection from '../components/ContactSection';
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 1, ease: 'easeOut', delay: 0.5 }}
             >
-              <img src="/src/images/abt2.webp" alt="abt2" className="w-full h-full object-cover rounded-2xl" />
+              <img src="/images/abt2.webp" alt="abt2" className="w-full h-full object-cover rounded-2xl" />
             </motion.div>
           </div>
         </section>
@@ -175,7 +175,7 @@ import ContactSection from '../components/ContactSection';
               transition={{ duration: 1, ease: 'easeOut', delay: 1.6 }}
             >
               <div className="aspect-[4/4] bg-gradient-to-br from-purple-100 to-purple-200 rounded-2xl flex items-center justify-center">
-                <img src="/src/images/abt3.webp" alt="abt3" className="w-full h-full object-cover rounded-2xl" />
+                <img src="/images/abt3.webp" alt="abt3" className="w-full h-full object-cover rounded-2xl" />
               </div>
             </motion.div>
           </div>

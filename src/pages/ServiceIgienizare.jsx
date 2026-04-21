@@ -49,7 +49,7 @@ export default function ServiceIgienizare() {
                 transition={{ duration: 1, ease: 'easeOut', delay: 0.6 }}
               >
                 <div className="aspect-[4/3] w-full bg-gradient-to-br from-purple-100 to-purple-200 rounded-2xl flex items-center justify-center">
-                  <img src="/src/images/srv6.webp" alt="Igienizare & dezinfectare" className="w-full h-full object-cover rounded-2xl" />
+                  <img src="/images/srv6.webp" alt="Igienizare & dezinfectare" className="w-full h-full object-cover rounded-2xl" />
                 </div>
               </motion.div>
               

@@ -21,7 +21,7 @@ export default function ContactSection() {
           y,
           height: '120%',
           top: '-10%',
-          backgroundImage: 'url(/src/images/img6.webp)',
+          backgroundImage: 'url(/images/img6.webp)',
           backgroundSize: 'cover',
           backgroundRepeat: 'no-repeat',
           backgroundPosition: 'center 75%',

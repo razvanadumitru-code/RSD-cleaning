@@ -49,7 +49,7 @@ export default function Hero() {
           {/* Right content */}
           <div className="flex-1 w-full flex justify-center md:justify-end items-center">
             <motion.img
-              src="/src/images/img1.webp"
+              src="/images/img1.webp"
               alt="Cleaning services"
               className="w-full max-w-[300px] md:max-w-[400px] lg:max-w-[450px] h-auto aspect-square object-cover rounded-lg"
               initial={{ opacity: 0, x: 50 }}

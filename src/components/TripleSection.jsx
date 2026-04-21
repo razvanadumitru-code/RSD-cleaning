@@ -70,7 +70,7 @@ export default function TripleSection() {
             {/* Left part - Image */}
             <div className="flex-1 w-full">
               <motion.img
-                src="/src/images/img2.webp"
+                src="/images/img2.webp"
                 alt="Cleaning services"
                 className="w-full max-w-[400px] md:max-w-[500px] lg:max-w-[550px] h-auto aspect-square object-cover rounded-lg mx-auto md:mx-0"
                 initial={{ opacity: 0, x: -50 }}

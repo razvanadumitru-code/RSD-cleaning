@@ -5,17 +5,17 @@ import { motion, useInView } from 'framer-motion';
 export default function SecondPurpleBanner() {
   const services = [
     {
-      image: '/src/images/img3.webp',
+      image: '/images/img3.webp',
       title: 'Curățenie generală',
       description: 'Reîmprospătează-ți spațiul cu serviciul nostru de curățenie la domiciliu.'
     },
     {
-      image: '/src/images/img4.webp',
+      image: '/images/img4.webp',
       title: 'Curățenie Birouri',
       description: 'Respiră mai curat cu serviciul nostru de îndepărtare a prafului.'
     },
     {
-      image: '/src/images/img5.webp',
+      image: '/images/img5.webp',
       title: 'Igienizare',
       description: 'Protejează-ți spațiul cu serviciul nostru de dezinfecție.'
     }

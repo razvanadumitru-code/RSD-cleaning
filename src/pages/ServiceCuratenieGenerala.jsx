@@ -49,7 +49,7 @@ export default function ServiceCuratenieGenerala() {
                 transition={{ duration: 1, ease: 'easeOut', delay: 0.6 }}
               >
                 <div className="aspect-[4/3] w-full bg-gradient-to-br from-purple-100 to-purple-200 rounded-2xl flex items-center justify-center">
-                  <img src="/src/images/srv1.webp" alt="Curățenie generală" className="w-full h-full object-cover rounded-2xl" />
+                  <img src="/images/srv1.webp" alt="Curățenie generală" className="w-full h-full object-cover rounded-2xl" />
                 </div>
               </motion.div>
               
