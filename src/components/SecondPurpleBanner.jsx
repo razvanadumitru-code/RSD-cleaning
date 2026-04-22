@@ -2,8 +2,8 @@ import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useInView } from 'framer-motion';
 
-import bannerImg3 from '../images/img3.webp';
-import bannerImg4 from '../images/img4.webp';
+import bannerImg3 from '../images/img3.avif';
+import bannerImg4 from '../images/img4.avif';
 import bannerImg5 from '../images/img5.webp';
 
 export default function SecondPurpleBanner() {

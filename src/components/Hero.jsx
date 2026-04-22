@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
-import heroImage from '../images/img1.webp';
+import heroImage from '../images/img1.avif';
 
 export default function Hero() {
   return (
@@ -22,7 +22,7 @@ export default function Hero() {
               className="text-3xl md:text-4xl lg:text-5xl font-fraunces font-semibold text-gray-900 mb-6 md:mb-8 lg:mb-12 text-left"
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 1, ease: 'easeOut' }}
+              transition={{ duration: 0.5, ease: 'easeOut' }}
             >
               Curatenie la cel mai mare nivel.
             </motion.h1>
@@ -30,14 +30,14 @@ export default function Hero() {
               className="text-base md:text-lg font-fraunces font-light italic text-gray-700 mb-6 md:mb-8 lg:mb-10 text-left"
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 1, ease: 'easeOut', delay: 0.3}}
+              transition={{ duration: 0.5, ease: 'easeOut', delay: 0.3}}
             >
               Oferim cele mai premium servicii de curatenie, de la curatenie usoara pana la curatat dupa constructor
             </motion.p>
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 1, ease: 'easeOut', delay: 0.5 }}
+              transition={{ duration: 0.5, ease: 'easeOut', delay: 0.5 }}
             >
               <Link
                 to="/contact"
@@ -58,7 +58,7 @@ export default function Hero() {
               className="w-full max-w-[300px] md:max-w-[400px] lg:max-w-[450px] h-auto aspect-square object-cover rounded-lg"
               initial={{ opacity: 0, x: 50 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 1, ease: 'easeOut', delay: 0.2 }}
+              transition={{ duration: 0.6, ease: 'easeOut', delay: 0.1 }}
             />
           </div>
         </div>

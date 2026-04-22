@@ -9,7 +9,7 @@ export default function ServiceGrid({
   description,
 }) {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, amount: 0.3 });
+  const isInView = useInView(ref, { once: true, amount: 0.1, margin: '-80px 0px' });
 
   const headerGroup = {
     hidden: { opacity: 0},

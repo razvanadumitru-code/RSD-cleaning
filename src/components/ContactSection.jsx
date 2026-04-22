@@ -2,7 +2,7 @@ import React, { useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useInView, useScroll, useSpring, useTransform } from 'framer-motion';
 
-import contactBg from '../images/img6.webp';
+import contactBg from '../images/img6.avif';
 
 export default function ContactSection() {
   const sectionRef = useRef(null);

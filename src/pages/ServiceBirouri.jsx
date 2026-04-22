@@ -5,7 +5,7 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import ContactSection from '../components/ContactSection';
 
-import serviceImage from '../images/srv3.webp';
+import serviceImage from '../images/srv3.avif';
 
 const ACCENT_PURPLE = '#7C3AED';
 

@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Check } from 'lucide-react';
 import StatsBar from './StatsBar';
 
-import tripleImage from '../images/img2.webp';
+import tripleImage from '../images/img2.avif';
 
 export default function TripleSection() {
   const viewport = { once: true, amount: 0.3 };

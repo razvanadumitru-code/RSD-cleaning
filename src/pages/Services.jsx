@@ -6,14 +6,14 @@ import ContactSection from '../components/ContactSection';
 import ServiceGrid from '../components/ServiceGrid';
 import ReviewsGrid from '../components/ReviewsGrid';
 
-import srv1 from '../images/srv1.webp';
-import srv2 from '../images/srv2.webp';
-import srv3 from '../images/srv3.webp';
-import srv4 from '../images/srv4.webp';
-import srv5 from '../images/srv5.webp';
-import srv6 from '../images/srv6.webp';
-import reviewImg3 from '../images/img3.webp';
-import reviewImg4 from '../images/img4.webp';
+import srv1 from '../images/srv1.avif';
+import srv2 from '../images/srv2.avif';
+import srv3 from '../images/srv3.avif';
+import srv4 from '../images/srv4.avif';
+import srv5 from '../images/srv5.avif';
+import srv6 from '../images/srv6.avif';
+import reviewImg3 from '../images/img3.avif';
+import reviewImg4 from '../images/img4.avif';
 import reviewImg5 from '../images/img5.webp';
 
 const ACCENT_PURPLE = '#7C3AED';

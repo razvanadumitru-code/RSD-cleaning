@@ -5,9 +5,9 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import ContactSection from '../components/ContactSection';
 
-import aboutImage1 from '../images/abt1.webp';
-import aboutImage2 from '../images/abt2.webp';
-import aboutImage3 from '../images/abt3.webp';
+import aboutImage1 from '../images/abt1.avif';
+import aboutImage2 from '../images/abt2.avif';
+import aboutImage3 from '../images/abt3.avif';
 
  export default function About() {
   const location = useLocation();
